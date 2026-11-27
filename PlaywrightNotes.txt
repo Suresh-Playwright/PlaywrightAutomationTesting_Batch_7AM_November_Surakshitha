@@ -1,0 +1,65 @@
+What is TypeScript ?
+
+TypeScript is a Programming Language developed by Microsoft.
+
+It helps developers write strctured and maintainable code.
+
+
+TypeScript allows us to specifiy what kind of information 
+we want to store.
+
+let age : number = 25;
+console.log(age)
+
+
+let means we are creating a variable.
+age is the variable name.
+number specifies the type of value.
+25 is the value
+console.log() displays the value.
+
+A variable stores information in a program.
+
+What  is Variable ?
+
+let studentName : string = "Suresh"
+
+let studentAge : number = 27
+
+let studentSalary : number = 86000
+
+console.log(studentName)
+console.log(studentAge)
+console.log(studentSalary)
+
+What are Data Types ?
+
+let name : string = "Ravi"
+
+let age : number = 25
+
+let isworking : boolean = true;
+
+What software do we need ?
+
+1. Visual Studio code - Used to write our code
+2. Node.js - Allows us to run JavaScript programs and Provides npm
+3. TypeScript - Compiler for using npm
+
+
+Step 1 :
+
+ mkdir TypeScript-Basics  
+
+ Step 2 :
+ cd TypeScript-Basics     
+
+ Step 3:
+ npm init -y      
+
+ Step 4:
+
+npm install -D typescript
+
+Step 5 :
+npx tsc --init    

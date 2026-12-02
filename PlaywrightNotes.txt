@@ -32,7 +32,8 @@ console.log(studentName)
 console.log(studentAge)
 console.log(studentSalary)
 
-What are Data Types ?
+
+
 
 let name : string = "Ravi"
 
@@ -63,3 +64,187 @@ npm install -D typescript
 
 Step 5 :
 npx tsc --init    
+
+
+Variables and Data Types:
+-------------------------
+
+Imagine you are developing a studen management application.
+
+You need to store:
+
+Student Name 
+Student age
+Student fees
+Student attendance Status
+Student mobile number.
+
+How can we store all this information in our application ?
+
+We need something called as Variables.
+
+Variable:
+
+A variable is a container used to store data in a program.
+Student information:
+
+Name : Suresh
+Age : 27
+fees : 90k
+Active : true
+
+let variableName : dataType = value;
+
+let -  keyword to declare a variable.
+variableName - name of the variable
+dataType - typeof Data.
+value - actual information stored.
+
+
+let studentName : string = "John Doe";
+console.log("Student Name: " + studentName);
+
+
+What happens if i change the student name ?
+
+let studentName : string = "John Doe";
+studentName= "Rahul"
+console.log("Student Name: " + studentName);
+
+Declare Variables:
+
+var , let  and const
+
+Keyword       Reassignment     Scope
+
+var             Allowed         Function
+
+let             Allowed          Blocks
+
+const           Not Allowed       Blocks
+
+const institueName : string = "TechWithSuresh";
+// institueName="ABC Institute"; // This will cause a compile-time error since const variables cannot be reassigned
+
+console.log("Institute Name: " + institueName);
+
+var :
+
+var city : string = "Hyderabad";
+city= "Bangalore";
+console.log(city);
+
+var city : string = "Hyderabad";
+var city= "Bangalore";
+console.log(city);
+
+let username= "Suresh";
+if(true)  {
+    let username= "Suresh";
+    console.log(username);
+}
+//console.log(username); // This will cause a compile-time error since username is not accessible outside the block scope
+
+let username= "Suresh";
+if(true)  {
+  
+    console.log(username);
+}
+console.log(username);
+
+Variables declared using let and const are block scoped. That means we cannot 
+access them outside the block in which they are declared.
+
+What is the difference b/w let and const ?
+
+let allows Reassignment , whereas const does not allow Reassignment.
+
+Note:
+
+A const object or array can still have its internal properties and elements modified
+.
+It is the variable binding that cannot be reassigned.
+
+
+
+Data Types :
+------------
+
+Imagine I stoe the value 100 in one variable and the Suresh in another variable.
+
+Are both values are the same type ?
+
+No
+
+100 is the number , whereas Suresh is text.
+
+Programming langauges use datat types to identify what kind of data a variable can 
+store
+
+Data Type      Example
+
+string         "Suresh"
+
+number         100 and 5.5
+
+boolean         true / false
+
+undefined      undefined
+
+null           null
+any            "Hello" / 100
+
+unknown      Any Incoming value.
+
+Whenever we store names , email , address , passwords , messages or URL's\
+we generally use the string data type.
+
+// Template Literals in TypeScript
+let firstName: string = "John";
+let lastName: string = "Doe";
+let fullName: string = `${firstName} ${lastName}`;
+console.log(`Full Name: ${fullName}`);
+
+
+
+// Template Literals in TypeScript
+let firstName: string = "John";
+let lastName: string = "Doe";
+let fullName: string = `${firstName} ${lastName}`;
+console.log(`Full Name: ${fullName}`);
+console.log(fullName); // Output: Full Name: John Doe
+
+number :
+
+let age : number = 25;
+let productPrice : number = 19.99;
+console.log("Age: " + age);
+console.log("Product Price: " + productPrice);
+
+
+Boolean:
+
+let isActive : boolean= true;
+
+console.log("Is Active: " + isActive);
+
+let isLoggedIn : boolean= false;
+console.log("Is Logged In: " + isLoggedIn);
+let isAvailable : boolean= true;
+console.log("Is Available: " + isAvailable);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
